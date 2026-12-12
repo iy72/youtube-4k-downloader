@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 >nul
-title YouTube 最高画质免安装下载器 (4K原画版 v5)
+title YouTube 最高画质免安装下载器 (4K原画版 v1)
 
 set "BASE_DIR=%~dp0"
 set "DL_DIR=%~dp0Downloads"
@@ -46,7 +46,7 @@ goto MENU
 :MENU
 cls
 echo ============================================================
-echo             YouTube 最高画质下载器 (4K/8K MKV v5)
+echo             YouTube 最高画质下载器 (4K/8K MKV v1)
 echo ============================================================
 echo  JS 解析引擎 : %JS_STATUS%
 echo  当前认证模式: %AUTH_NAME%
